@@ -3,7 +3,7 @@
 Two Agent Skills for Claude Code, Claude.ai and other agents that read `SKILL.md`:
 
 - **seo-content** plans, writes, rewrites and audits web pages that need to rank in Google and be cited by AI answers (Google AI Overviews, ChatGPT, Perplexity, Claude).
-- **client-web-copy** sets the sentence-level rules for website copy: industry register, pain points in the customer's words, headline and CTA tests, removing AI tells, and never inventing facts.
+- **client-web-copy** sets the sentence-level rules for website copy: industry register, pain points in the customer's words, headline and CTA tests, finding the client's own voice in their interviews and posts, removing AI tells, and never inventing facts.
 
 They are the skills [Social Script](https://www.socialscript.in), a web and SEO agency in Bengaluru, uses on its own site and on client sites. The rules come from our own data, not from a tips list.
 

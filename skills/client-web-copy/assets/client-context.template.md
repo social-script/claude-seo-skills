@@ -23,6 +23,9 @@ Read this before writing any page for this client. Update it when you learn some
 
 ## Voice
 - Writing sample location (email, brochure, page):
+- Interviews, talks and social accounts reviewed (links), and where the notes are saved:
+- How the owner speaks (blunt, formal, funny; phrases they repeat):
+- Quotes and stories awaiting the client's approval:
 - Formality (formal / plain professional / conversational):
 - Spelling (UK/Indian English or US):
 - Words and phrases they like:

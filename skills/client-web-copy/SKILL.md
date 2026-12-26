@@ -1,6 +1,6 @@
 ---
 name: client-web-copy
-description: Write, rewrite or review website copy for agency clients — service pages, landing pages, homepages, industry/vertical pages, case studies, About pages, headlines and CTAs — so it reads as a company that works in the client's industry, not as generic AI marketing copy. Use whenever writing or editing any page a business will publish to win customers, especially B2B (exporters, manufacturers, traders, clinics, professional services), and whenever copy is described as sounding "too AI", "generic", "like ChatGPT wrote it", or needs to match a client's or competitor's tone. Also use to audit existing copy without rewriting it. Trigger even if the user doesn't name this skill. Covers pre-writing questions, register and industry vocabulary, pain points, headline and CTA tests, stripping AI tells by severity, never inventing facts, keyword restraint, E-E-A-T proof, and when statistics help versus hurt.
+description: Write, rewrite or review website copy for agency clients — service pages, landing pages, homepages, industry/vertical pages, case studies, About pages, headlines and CTAs — so it reads as a company that works in the client's industry, not as generic AI marketing copy. Use whenever writing or editing any page a business will publish to win customers, especially B2B (exporters, manufacturers, traders, clinics, professional services), and whenever copy is described as sounding "too AI", "generic", "like ChatGPT wrote it", or needs to match a client's or competitor's tone. Also use to audit existing copy without rewriting it. Trigger even if the user doesn't name this skill. Covers pre-writing questions, register and industry vocabulary, pain points, headline and CTA tests, finding the client's own voice in their interviews and social posts, stripping AI tells by severity, never inventing facts, keyword restraint, E-E-A-T proof, and when statistics help versus hurt.
 ---
 
 # Client Web Copy
@@ -25,7 +25,7 @@ Pick the mode from the request. It decides how much you are allowed to change.
 
 **1. Never add a fact.** When writing or rewriting, do not introduce a number, name, date, location, client, certification, quote, statistic or claim that is not in the source material or given by the user. If a sentence needs a detail you do not have, ask for it or write a simpler sentence. Check claims about the client's own site against the live site. A plausible guess published as fact is worse than any AI tell.
 
-**2. Never inject a fake human voice.** Removing AI tells tends to install a different fingerprint: an invented speaker ("in my experience", "I've seen this a hundred times"), manufactured stakes ("now more than ever", "in a world where"), forced contrarianism ("everyone says X, but they're wrong"), performed candour ("let's be honest", "here's the thing", "real talk"), and choppy one-line fragments used for rhythm. None of these may be added to copy that did not already contain them. The goal is plain, specific writing, not a personality.
+**2. Never inject a fake human voice.** Removing AI tells tends to install a different fingerprint: an invented speaker ("in my experience", "I've seen this a hundred times"), manufactured stakes ("now more than ever", "in a world where"), forced contrarianism ("everyone says X, but they're wrong"), performed candour ("let's be honest", "here's the thing", "real talk"), and choppy one-line fragments used for rhythm. None of these may be added to copy that did not already contain them. The goal is plain, specific writing, not a personality. Where a page does have personality, it comes from the client's own recorded words (`references/client-voice.md`), never from you.
 
 ## Before writing
 
@@ -34,9 +34,10 @@ Read `references/before-writing.md` and work through it. In short:
 1. **Load the client context file** if one exists (`.claude/client-context.md` in the client's repo). If not, create it from `assets/client-context.template.md` and ask only for what is missing. It saves every future page from starting from zero.
 2. **Answer the pre-writing questions**: the one action the page should produce, who the reader is, what words they use for their problem, their objections, where the traffic comes from and what the visitor already knows.
 3. **Get a writing sample** if you can — the client's own emails, brochure, proposals or a page they like. A sample sets the voice and overrides the defaults in this skill, including the dash rule.
-4. **Load the house style** if the client has one (`.claude/house-style.json`, template in `assets/`): spelling, banned words, dash policy, formality.
-5. **Read the top 3 ranking pages** for the target term. Learn what vocabulary is table stakes, what every page does, and the one thing none of them says. That gap is your angle.
-6. **Collect 20–30 real industry terms.** See `references/register.md`.
+4. **Find the client's voice.** For a homepage, About page, full site, or any copy that "doesn't sound like us", go through the owner's interviews and the company's posts first. Follow `references/client-voice.md`. This does more for the copy than any rule below.
+5. **Load the house style** if the client has one (`.claude/house-style.json`, template in `assets/`): spelling, banned words, dash policy, formality.
+6. **Read the top 3 ranking pages** for the target term. Learn what vocabulary is table stakes, what every page does, and the one thing none of them says. That gap is your angle.
+7. **Collect 20–30 real industry terms.** See `references/register.md`.
 
 ## Process
 
@@ -49,7 +50,7 @@ Read `references/before-writing.md` and work through it. In short:
    - *Zero risk* — near each CTA, are objections answered, trust signals visible, costs and next steps clear?
 4. **Strip the AI tells.** Read `references/ai-tells.md`. Fix P0 and strong tells on one sighting; act on weak tells only where several cluster. Then run `scripts/copycheck.py <file>` (add `--list` to see each hit, `--style <house-style.json>` for client rules).
 5. **Survivor check.** After rewriting, look again for the five tells that most often survive a rewrite: a contrast (including "rather than"), a one-line closer, a dash, a list of three, a bold label.
-6. **Check fidelity.** Compare the draft against the source. Any added fact is an error. Any lost claim is an error unless a rule told you to cut it.
+6. **Check fidelity.** Compare the draft against the source. Any added fact is an error. Any lost claim is an error unless a rule told you to cut it. For copy built from interviews, trace each fact, story and quote to its source line and look for the drifts listed in `references/client-voice.md`.
 7. **Check keyword restraint** (below), and on protected pages confirm the earning phrases are still at or above their previous counts.
 8. **Read it as the client.** Would they forward this to a customer? Would any line embarrass them?
 
@@ -111,7 +112,7 @@ Guides and blog posts are different: they are read rather than evaluated, so lon
 These are common in other copywriting skills and do not fit our clients:
 
 - Stat-led persuasion ("+81% conversions") on service pages
-- Humour and rhetorical questions as default devices — wrong register for most Indian B2B buyers
+- Humour and rhetorical questions as default devices — wrong register for most Indian B2B buyers. The exception is humour the client already uses in public
 - Adding opinions or reactions to "sound human" (see rule 2)
 - Word-count targets
 - Simulated "expert panel" scores
@@ -119,6 +120,7 @@ These are common in other copywriting skills and do not fit our clients:
 ## Files
 
 - `references/before-writing.md` — pre-writing questions, the claim tests, Who/How/Why and E-E-A-T, delivery format.
+- `references/client-voice.md` — finding, using and checking the client's own voice from interviews and posts.
 - `references/ai-tells.md` — every AI pattern by severity, with before/after rewrites. Read before reviewing any draft.
 - `references/register.md` — researching an industry's vocabulary, writing samples, house styles.
 - `references/examples.md` — real before/after passages from client work.
