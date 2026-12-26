@@ -10,7 +10,7 @@
       "name": "seo-skills",
       "source": "./",
       "description": "Plan, write, rewrite and audit pages that rank in Google and get cited by AI answers (seo-content), plus sentence-level web copy rules (client-web-copy).",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "homepage": "https://www.socialscript.in/claude-seo-skills",
       "repository": "https://github.com/social-script/claude-seo-skills",
       "license": "MIT",
