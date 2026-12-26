@@ -1,6 +1,6 @@
 ---
 name: client-web-copy
-description: Write, rewrite or review website copy for agency clients — service pages, landing pages, homepages, industry/vertical pages, case studies, About pages, headlines and CTAs — so it reads as a company that works in the client's industry, not as generic AI marketing copy. Use whenever writing or editing any page a business will publish to win customers, especially B2B (exporters, manufacturers, traders, clinics, professional services), and whenever copy is described as sounding "too AI", "generic", "like ChatGPT wrote it", or needs to match a client's or competitor's tone. Also use to audit existing copy without rewriting it. Trigger even if the user doesn't name this skill. Covers pre-writing questions, register and industry vocabulary, pain points, headline and CTA tests, finding the client's own voice in their interviews and social posts, stripping AI tells by severity, never inventing facts, keyword restraint, E-E-A-T proof, and when statistics help versus hurt.
+description: Write, rewrite or review website copy for agency clients — service pages, landing pages, homepages, industry/vertical pages, case studies, About pages, headlines and CTAs — so it reads as a company that works in the client's industry, not as generic AI marketing copy. Use whenever writing or editing any page a business will publish to win customers, especially B2B (exporters, manufacturers, traders, clinics, professional services), and whenever copy is described as sounding "too AI", "generic", "like ChatGPT wrote it", or needs to match a client's or competitor's tone. Also use to audit existing copy without rewriting it. Trigger even if the user doesn't name this skill. Covers pre-writing questions, register and industry vocabulary, pain points, headline and CTA tests, finding the client's own voice in their interviews and social posts, stripping AI tells by severity, never inventing facts, keyword restraint, E-E-A-T proof, plain technical English for specs, and when statistics help versus hurt.
 ---
 
 # Client Web Copy
@@ -43,6 +43,7 @@ Read `references/before-writing.md` and work through it. In short:
 
 1. **Write the pain points first.** Usually the strongest section and the easiest to get wrong (see below).
 2. **Draft in plain declaratives.** One idea per sentence, one argument per section, varied sentence length.
+   For specifications, step-by-step instructions, safety text, or readers whose first language is not English, use `references/plain-technical.md` for those parts only.
 3. **Run the claim tests** from `references/before-writing.md` on every headline, benefit line and CTA:
    - *So what?* — every claim answers why the reader should care, usually via a "which means…" bridge
    - *Now you can…* — prefix the headline; if the result is compelling **and** true, it works
@@ -121,6 +122,7 @@ These are common in other copywriting skills and do not fit our clients:
 
 - `references/before-writing.md` — pre-writing questions, the claim tests, Who/How/Why and E-E-A-T, delivery format.
 - `references/client-voice.md` — finding, using and checking the client's own voice from interviews and posts.
+- `references/plain-technical.md` — optional rules for technical content, based on Simplified Technical English.
 - `references/ai-tells.md` — every AI pattern by severity, with before/after rewrites. Read before reviewing any draft.
 - `references/register.md` — researching an industry's vocabulary, writing samples, house styles.
 - `references/examples.md` — real before/after passages from client work.
